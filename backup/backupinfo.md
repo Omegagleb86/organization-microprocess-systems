@@ -40,9 +40,9 @@ Organization Microproccess Systems/Лекция 1.md:
       digest: 5eb589fe6f5bc05247fbdbe42efbaf06ae4f8c5bfa2f68de93428644939e82ee
 Organization Microproccess Systems/Organization Microproccess Systems.md:
   filename: Organization Microproccess Systems/Organization Microproccess Systems.md
-  digest: a9fc50b3212e11555112d7e01c50152e03f1485238129abd3e770c55825e7ff2
-  mtime: 1794833077103
-  processed: 1794833091550
+  digest: 9d596550877b8fefa7045b8e771bf5ed000a7cb3bbcc0ff4bc61a0647dd239fb
+  mtime: 1796011434727
+  processed: 1796011446961
   missing: false
   history:
     - zipName: 2026-9-25-33513.zip
@@ -89,6 +89,10 @@ Organization Microproccess Systems/Organization Microproccess Systems.md:
       modified: 2026-11-16T12:44:37.103Z
       processed: 1794833091550
       digest: a9fc50b3212e11555112d7e01c50152e03f1485238129abd3e770c55825e7ff2
+    - zipName: 2026-11-30-32646.zip
+      modified: 2026-11-30T04:03:54.727Z
+      processed: 1796011446961
+      digest: 9d596550877b8fefa7045b8e771bf5ed000a7cb3bbcc0ff4bc61a0647dd239fb
 Templates/Утверждение.md:
   filename: Templates/Утверждение.md
   digest: 785cfaa696f553e1dcfdf9fa1cd9eb81a33c876d882566001f968b4c062f482d
@@ -232,9 +236,9 @@ Templates/Замечание.md:
       digest: 89615286802d75c986b0b3ffa74f5dffe2a69015628668349b61c5ad8e431bdc
 Excalidraw/OMPS.md:
   filename: Excalidraw/OMPS.md
-  digest: 4b6c39760215b6bf42cc1324d8583e3db3ef23cd2cfb20134260dcedcfecedef
-  mtime: 1794833039559
-  processed: 1794833091550
+  digest: b0ff25e4403615ec98022dc3fc11cd5d13ab15f76286c69d2649ca82fd3933cd
+  mtime: 1796011423755
+  processed: 1796011446961
   missing: false
   history:
     - zipName: 2026-9-25-33725.zip
@@ -285,6 +289,10 @@ Excalidraw/OMPS.md:
       modified: 2026-11-16T12:43:59.559Z
       processed: 1794833091550
       digest: 4b6c39760215b6bf42cc1324d8583e3db3ef23cd2cfb20134260dcedcfecedef
+    - zipName: 2026-11-30-32646.zip
+      modified: 2026-11-30T04:03:43.755Z
+      processed: 1796011446961
+      digest: b0ff25e4403615ec98022dc3fc11cd5d13ab15f76286c69d2649ca82fd3933cd
 Дополнения/Арифметическое логическое устройство.md:
   filename: Дополнения/Арифметическое логическое устройство.md
   digest: b1a3ce9e76285e0f64c1a5c3f4e7690956ae6d9237415f81981a24afdc6659b7
@@ -578,5 +586,16 @@ Organization Microproccess Systems/Лекция 10.md:
       modified: 2026-11-16T12:44:23.144Z
       processed: 1794833091550
       digest: 95176840340c8139eac396ded013af4090b85f1b916f2e483f2113717966d3f4
+Organization Microproccess Systems/Лекция 11.md:
+  filename: Organization Microproccess Systems/Лекция 11.md
+  digest: 111bd1fc719cbba69ba090e656a2ec7869923370b485207e715fe8242b6eb8c9
+  mtime: 1796011417240
+  processed: 1796011446961
+  missing: false
+  history:
+    - zipName: 2026-11-30-32646.zip
+      modified: 2026-11-30T04:03:37.240Z
+      processed: 1796011446961
+      digest: 111bd1fc719cbba69ba090e656a2ec7869923370b485207e715fe8242b6eb8c9
 
 ```
