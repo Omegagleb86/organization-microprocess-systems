@@ -40,9 +40,9 @@ Organization Microproccess Systems/Лекция 1.md:
       digest: 5eb589fe6f5bc05247fbdbe42efbaf06ae4f8c5bfa2f68de93428644939e82ee
 Organization Microproccess Systems/Organization Microproccess Systems.md:
   filename: Organization Microproccess Systems/Organization Microproccess Systems.md
-  digest: dddc8e104021c72ff5314a1145865d7f32dc834a48785999dcb9b901f47ef531
-  mtime: 1796091623783
-  processed: 1796091625736
+  digest: 01765b50e55db4db3aada848bb3bb7eca6912ea649358c8e55ff7034896d51a6
+  mtime: 1796702967028
+  processed: 1796702973617
   missing: false
   history:
     - zipName: 2026-9-25-33513.zip
@@ -97,6 +97,10 @@ Organization Microproccess Systems/Organization Microproccess Systems.md:
       modified: 2026-12-01T02:20:23.783Z
       processed: 1796091625736
       digest: dddc8e104021c72ff5314a1145865d7f32dc834a48785999dcb9b901f47ef531
+    - zipName: 2026-12-8-32973.zip
+      modified: 2026-12-08T04:09:27.028Z
+      processed: 1796702973617
+      digest: 01765b50e55db4db3aada848bb3bb7eca6912ea649358c8e55ff7034896d51a6
 Templates/Утверждение.md:
   filename: Templates/Утверждение.md
   digest: 785cfaa696f553e1dcfdf9fa1cd9eb81a33c876d882566001f968b4c062f482d
@@ -240,9 +244,9 @@ Templates/Замечание.md:
       digest: 89615286802d75c986b0b3ffa74f5dffe2a69015628668349b61c5ad8e431bdc
 Excalidraw/OMPS.md:
   filename: Excalidraw/OMPS.md
-  digest: 5b3439bfe06c67016234cd45bdc4c601689303a03ded6897e729720c3d6863ed
-  mtime: 1796091608611
-  processed: 1796091625736
+  digest: 8913fb7c087fc29c17c54c48d3971356d1ab8325aceaf119022f5025f182f054
+  mtime: 1796701329019
+  processed: 1796702973617
   missing: false
   history:
     - zipName: 2026-9-25-33725.zip
@@ -301,6 +305,10 @@ Excalidraw/OMPS.md:
       modified: 2026-12-01T02:20:08.611Z
       processed: 1796091625736
       digest: 5b3439bfe06c67016234cd45bdc4c601689303a03ded6897e729720c3d6863ed
+    - zipName: 2026-12-8-32973.zip
+      modified: 2026-12-08T03:42:09.019Z
+      processed: 1796702973617
+      digest: 8913fb7c087fc29c17c54c48d3971356d1ab8325aceaf119022f5025f182f054
 Дополнения/Арифметическое логическое устройство.md:
   filename: Дополнения/Арифметическое логическое устройство.md
   digest: b1a3ce9e76285e0f64c1a5c3f4e7690956ae6d9237415f81981a24afdc6659b7
@@ -627,5 +635,60 @@ Organization Microproccess Systems/Лекция 12.md:
       modified: 2026-12-01T02:20:02.829Z
       processed: 1796091625736
       digest: b5512768ebb2d9cb000d37a72b4410c991fc583f7975991ecc10e6fdff3de926
+Дополнения/Регистр Обслуживания Запросов.md:
+  filename: Дополнения/Регистр Обслуживания Запросов.md
+  digest: 70fd8a4fe1d2391aed7b3cb84a045e99d742329016bbd1df76f25a83b26ac465
+  mtime: 1796702145327
+  processed: 1796702973617
+  missing: false
+  history:
+    - zipName: 2026-12-8-32973.zip
+      modified: 2026-12-08T03:55:45.327Z
+      processed: 1796702973617
+      digest: 70fd8a4fe1d2391aed7b3cb84a045e99d742329016bbd1df76f25a83b26ac465
+Дополнения/Схема Фиксации Запросов.md:
+  filename: Дополнения/Схема Фиксации Запросов.md
+  digest: 8f8f1a2e4430ba2a6a8d0bbb577184f00e08f595ba4dc4e5528973e86a8f7043
+  mtime: 1796702088123
+  processed: 1796702973617
+  missing: false
+  history:
+    - zipName: 2026-12-8-32973.zip
+      modified: 2026-12-08T03:54:48.123Z
+      processed: 1796702973617
+      digest: 8f8f1a2e4430ba2a6a8d0bbb577184f00e08f595ba4dc4e5528973e86a8f7043
+Дополнения/Схема Маскирования и Анализа Запросов.md:
+  filename: Дополнения/Схема Маскирования и Анализа Запросов.md
+  digest: ea2dc748adc08c29dd7bf74db942c6d5c35c0276975805d4cf64acca13ca9045
+  mtime: 1796702011409
+  processed: 1796702973617
+  missing: false
+  history:
+    - zipName: 2026-12-8-32973.zip
+      modified: 2026-12-08T03:53:31.409Z
+      processed: 1796702973617
+      digest: ea2dc748adc08c29dd7bf74db942c6d5c35c0276975805d4cf64acca13ca9045
+Дополнения/Контроллер приоритетных прерываний.md:
+  filename: Дополнения/Контроллер приоритетных прерываний.md
+  digest: bb5e3268c09c82fe999b2398d79165ceaa6ba25b0f903319582f5dd8d9d6a74f
+  mtime: 1796698567404
+  processed: 1796702973617
+  missing: false
+  history:
+    - zipName: 2026-12-8-32973.zip
+      modified: 2026-12-08T02:56:07.404Z
+      processed: 1796702973617
+      digest: bb5e3268c09c82fe999b2398d79165ceaa6ba25b0f903319582f5dd8d9d6a74f
+Organization Microproccess Systems/Лекция 13.md:
+  filename: Organization Microproccess Systems/Лекция 13.md
+  digest: e0c409f339cb5ecc3e367b730eca4066a0080c14e249e4a8e6fa91a469191da7
+  mtime: 1796702937572
+  processed: 1796702973617
+  missing: false
+  history:
+    - zipName: 2026-12-8-32973.zip
+      modified: 2026-12-08T04:08:57.572Z
+      processed: 1796702973617
+      digest: e0c409f339cb5ecc3e367b730eca4066a0080c14e249e4a8e6fa91a469191da7
 
 ```
